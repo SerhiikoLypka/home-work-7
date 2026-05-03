@@ -7,6 +7,9 @@
 
 /* BODY */
 body {
+    body {
+  background: red;
+}
     font-family: Arial, sans-serif;
     background: linear-gradient(to right, #eef2f7, #dde6f0);
 }
